@@ -16,11 +16,13 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="icon" href="media/icon.png" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="media/bud.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="media/flower-bud.webp" as="image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Ruslan Trubchik","alternateName":"Руслан Трубчик","jobTitle":"Media artist","url":"https://trubchik.com/","sameAs":["https://www.youtube.com/channel/UCyRrYKiL1JNRt5lAoC3n2gQ","https://www.instagram.com/ruslan.worlds","https://www.tiktok.com/@intentionalist","https://t.me/trubchik"]}
+{"@context":"https://schema.org","@type":"Person","name":"Ruslan Trubchik","alternateName":"Руслан Трубчик","jobTitle":"Media artist","url":"https://trubchik.com/","sameAs":["https://www.youtube.com/channel/UCyRrYKiL1JNRt5lAoC3n2gQ","https://www.instagram.com/ruslan.worlds","https://t.me/trubchik"]}
 </script>
 <style>
 @font-face{font-family:Cormorant;src:url(fonts/cormorant-latin.woff2) format("woff2");font-weight:300 700;font-display:swap}
@@ -176,7 +178,7 @@ dialog[open]{animation:rise .5s var(--ease)}
 <header class="top">
   <div><span lang="ru">Руслан Трубчик</span><span lang="en">Ruslan Trubchik</span><small><span lang="ru">медиахудожник</span><span lang="en">media artist</span></small></div>
   <div class="tools"><a class="quiet" href="https://t.me/trubchik" target="_blank" rel="noopener">Telegram</a>
-  <nav class="langs" aria-label="Language / Язык"><button data-lang="ru">RU</button><button data-lang="en">EN</button></nav></div>
+  <nav class="langs" aria-label="Language / Язык"><button data-lang="en">EN</button><button data-lang="ru">RU</button></nav></div>
 </header>
 
 <main>
@@ -212,11 +214,11 @@ dialog[open]{animation:rise .5s var(--ease)}
     <p><span lang="ru">Раскрывается от моей импровизации на фортепиано.</span><span lang="en">It blooms as I improvise on the piano.</span></p>
     <span class="go"><span><span lang="ru">Смотреть фильм</span><span lang="en">Watch the film</span> · 2:59</span><svg viewBox="0 0 22 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5"/></svg></span></div>
   </a>
-  <a class="world reveal" href="https://www.tiktok.com/@intentionalist" target="_blank" rel="noopener">
-    <video data-loop="media/orbis.mp4" style="--shape:800/880" muted playsinline loop preload="none" poster="media/orbis.webp" aria-hidden="true"></video>
+  <a class="world reveal" href="https://www.youtube.com/channel/UCyRrYKiL1JNRt5lAoC3n2gQ" target="_blank" rel="noopener">
+    <video data-loop="media/depth.mp4" style="--shape:800/880" muted playsinline loop preload="none" poster="media/depth.webp" aria-hidden="true"></video>
     <div class="cap"><h2><span lang="ru">Глубина</span><span lang="en">Depth</span></h2>
     <p><span lang="ru">Живой эфир: зрители выбирают существо, я бужу его музыкой.</span><span lang="en">A live stream: viewers pick a creature, I wake it with music.</span></p>
-    <span class="go"><span><span lang="ru">Эфиры в TikTok</span><span lang="en">Streams on TikTok</span></span><svg viewBox="0 0 22 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5"/></svg></span></div>
+    <span class="go"><span><span lang="ru">Следующие эфиры на YouTube</span><span lang="en">Next streams on YouTube</span></span><svg viewBox="0 0 22 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5"/></svg></span></div>
   </a>
 </section>
 
@@ -252,7 +254,7 @@ function speak(lang) {
   all('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
 }
 const asked = here.searchParams.get('lang');
-speak(['ru', 'en'].includes(asked) ? asked : /^(ru|be|uk)/.test(navigator.language) ? 'ru' : 'en');
+speak(['ru', 'en'].includes(asked) ? asked : 'en');
 all('[data-lang]').forEach(b => b.onclick = () => {
   speak(b.dataset.lang);
   here.searchParams.set('lang', b.dataset.lang);
