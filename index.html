@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CODE ALIVE · Ruslan Trubchik</title>
-<meta name="description" content="A flower that hears music. First steps toward music you can see, by media artist Ruslan Trubchik.">
+<title>Ruslan Trubchik · media artist</title>
+<meta name="description" content="Music, light and 3D worlds by media artist Ruslan Trubchik. Watch the film CODE ALIVE.">
 <link rel="canonical" href="https://trubchik.com/">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://trubchik.com/">
-<meta property="og:title" content="CODE ALIVE · Ruslan Trubchik">
-<meta property="og:description" content="A flower that hears music.">
+<meta property="og:title" content="Ruslan Trubchik · media artist">
+<meta property="og:description" content="Music, light and 3D worlds.">
 <meta property="og:image" content="https://trubchik.com/media/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
 <link rel="preload" href="fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="media/flower-bud.webp" as="image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Ruslan Trubchik","alternateName":"Руслан Трубчик","jobTitle":"Media artist","url":"https://trubchik.com/","sameAs":["https://www.youtube.com/channel/UCyRrYKiL1JNRt5lAoC3n2gQ","https://www.instagram.com/ruslan.worlds"]}
+{"@context":"https://schema.org","@type":"Person","name":"Ruslan Trubchik","alternateName":"Руслан Трубчик","jobTitle":"Media artist","url":"https://trubchik.com/","sameAs":["https://www.youtube.com/channel/UCyRrYKiL1JNRt5lAoC3n2gQ","https://www.instagram.com/ruslan.worlds","https://www.tiktok.com/@intentionalist","https://t.me/trubchik"]}
 </script>
 <style>
 @font-face{font-family:Cormorant;src:url(fonts/cormorant-latin.woff2) format("woff2");font-weight:300 700;font-display:swap}
@@ -49,9 +49,10 @@ button,a{color:inherit;font:inherit;text-decoration:none;background:none;border:
 
 /* top line */
 .top{position:absolute;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:flex-start;padding:calc(env(safe-area-inset-top) + clamp(20px,3vw,36px)) var(--pad) 0;line-height:1.35}
-.top small{display:block;font-size:15px;color:var(--mist)}
+.top small{display:block;font-size:16px;color:var(--mist)}
+.top>div:first-child{font-size:20px}
 .tools{display:flex;gap:clamp(10px,2.2vw,30px);margin:-11px -10px 0 0}
-.quiet{min-height:44px;color:var(--gold);transition:color .3s}
+.quiet{display:inline-flex;align-items:center;min-height:44px;color:var(--gold);transition:color .3s}
 .quiet:hover{color:#ffe2ae}
 .langs{display:flex;gap:4px}
 .langs button{min-width:36px;min-height:44px;color:var(--mist);font-size:16px;transition:color .3s}
@@ -94,11 +95,24 @@ h1 span:last-child{grid-column:3;animation:settle 3.2s var(--ease) .55s both}
 .artist p{margin-top:clamp(24px,2.6vw,40px);max-width:24em;color:var(--mist);font-size:clamp(18px,1.35vw,21px);text-wrap:balance}
 .artist video{display:block;width:108%;margin-left:-8%;height:auto;aspect-ratio:1440/1386;max-height:94svh;object-fit:contain;object-position:right}
 .artist .sign{font:italic 500 clamp(24px,2vw,31px)/1.3 Cormorant,Garamond,serif;color:var(--gold);max-width:21em}
-.sign .line,.note .line{display:block}
-.artist .note{margin-top:16px;font-size:16px;color:var(--mist)}
 
-/* 3 — the next world on the horizon */
-.horizon{position:relative;overflow:hidden;min-height:min(72svh,44vw);padding:0 var(--pad);display:flex}
+.line{display:block}
+
+/* 3 — two more worlds, each floating in the dark */
+.worlds{display:grid;grid-template-columns:1.66fr .91fr;gap:clamp(20px,4vw,72px);padding:clamp(40px,9vh,120px) var(--pad)}
+.world{display:block}
+.world video{display:block;width:100%;height:auto;aspect-ratio:var(--shape)}
+.world .cap{display:block;margin-top:clamp(14px,1.6vw,26px)}
+.world h2{font:400 clamp(34px,3.4vw,54px)/1.1 Cormorant,Garamond,serif;letter-spacing:.1em;text-transform:uppercase}
+.world p{margin-top:8px;max-width:25em;color:var(--mist);font-size:clamp(18px,1.35vw,21px);line-height:1.45;text-wrap:balance}
+.go{display:inline-flex;align-items:center;gap:14px;margin-top:4px;min-height:44px;color:var(--gold);transition:color .3s}
+.go svg{width:22px;height:12px;flex:none;stroke:currentColor;fill:none;stroke-width:1.2;transition:transform .4s var(--ease)}
+.world:hover .go{color:#ffe2ae}
+.world:hover .go svg{transform:translateX(5px)}
+
+/* 4 — write to me, above the horizon */
+.horizon{position:relative;overflow:hidden;min-height:max(100svh,64vw);padding:0 var(--pad);display:flex;flex-direction:column;align-items:center}
+.write{position:relative;z-index:2;margin-top:clamp(70px,15svh,170px)}
 .support{display:inline-flex;align-items:center;margin-top:clamp(30px,3vw,44px);min-height:60px;padding:0 34px 3px;border-radius:30px;background:var(--gold);color:#120d06;font:500 20px/1 Jost,sans-serif;transition:background .4s,box-shadow .6s}
 .support:hover{background:#ffe2ae;box-shadow:0 0 60px #f3cf8e55}
 .planet{position:absolute;left:50%;bottom:0;width:min(1500px,max(100vw,820px));aspect-ratio:1;transform:translate(-50%,66%);z-index:0;-webkit-mask:linear-gradient(#000 22%,#0006 36%);mask:linear-gradient(#000 22%,#0006 36%)}
@@ -109,43 +123,19 @@ footer nav{display:flex;gap:clamp(18px,2.4vw,34px)}
 footer a{display:inline-flex;align-items:center;min-height:44px;transition:color .3s}
 footer a:hover{color:var(--gold)}
 
-/* dialogs */
-dialog{color:var(--ivory);background:#0b0a0a;border:1px solid var(--line);border-radius:22px;width:min(94vw,470px);max-height:94svh;margin:auto;padding:26px 28px 28px;overflow:auto;overscroll-behavior:contain}
-dialog::backdrop{background:#000c;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+/* the film window */
+dialog{color:var(--ivory);margin:auto;overscroll-behavior:contain}
 dialog[open]{animation:rise .5s var(--ease)}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}
 .bar{display:flex;justify-content:space-between;align-items:center;min-height:44px}
-.x{width:44px;height:44px;margin:-4px -12px -4px auto;display:grid;place-items:center}
+.x{width:44px;height:44px;display:grid;place-items:center}
 .x svg{width:18px;height:18px;stroke:var(--mist);stroke-width:1.3;fill:none;transition:stroke .3s}
 .x:hover svg{stroke:var(--ivory)}
-dialog h2{font:300 clamp(21px,6.05vw,29px)/1.2 Jost,sans-serif}
-dialog .sub{color:var(--mist);margin:2px 0 16px}
-.way{display:flex;width:100%;align-items:center;justify-content:space-between;gap:18px;text-align:left;padding:16px 0 17px;border-top:1px solid var(--line);font-size:20px;line-height:1.3;transition:color .3s}
-.way small{display:block;text-wrap:balance;font-size:16px;line-height:1.4;color:var(--mist);margin-top:2px}
-.way svg{width:22px;height:12px;flex:none;stroke:var(--gold);fill:none;stroke-width:1.2;transition:transform .4s var(--ease)}
-.way:hover{color:var(--gold)}
-.way:hover svg{transform:translateX(5px)}
-.back{color:var(--gold);min-height:44px}
-.coins{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:14px 0 20px;border:0;padding:0}
-.coins label{position:relative;grid-column:span 2}
-.coins label:nth-of-type(n+4){grid-column:span 3}
-.coins input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
-.coins span{display:block;text-align:center;padding:8px 4px 9px;border:1px solid var(--line);border-radius:12px;font-size:18px;line-height:1.2;font-weight:400}
-.coins small{display:block;font-size:14px;font-weight:300;color:var(--mist)}
-.coins input:checked+span{border-color:var(--gold);color:var(--gold)}
-.coins input:focus-visible+span{outline:1px solid var(--gold);outline-offset:3px}
-#qr{display:block;width:min(200px,28svh);height:auto;margin:0 auto 16px;border-radius:10px}
-#address{display:block;text-align:center;font:400 15px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
-.only{text-align:center;font-size:17px;line-height:1.45;color:var(--mist);margin:10px 0 18px;text-wrap:balance}
-.only b{font-weight:400;color:var(--ivory)}
-.copy{width:100%;min-height:56px;padding-bottom:2px;border-radius:28px;background:var(--gold);color:#120d06;font-weight:500;font-size:19px}
-.copy:hover{background:#ffe2ae}
 #film{width:min(96vw,calc((100svh - 90px)*16/9));max-height:none;padding:0;background:#000;border:0;border-radius:0;overflow:visible}
 #film .frame{aspect-ratio:16/9;background:#000}
 #film iframe{width:100%;height:100%;border:0;display:block}
 #film .bar a{color:var(--mist)}#film .bar a:hover{color:var(--gold)}
 #film .x{margin:0 -12px 0 0}
-#film .quiet{margin-left:auto;margin-right:22px}
 #film::backdrop{background:#000}
 
 /* quiet appearance on scroll */
@@ -165,14 +155,17 @@ dialog .sub{color:var(--mist);margin:2px 0 16px}
   .steps span span:nth-child(2){padding-left:.7em}
   .steps span span:nth-child(3){padding-left:1.4em}
   .steps span span:nth-child(4){padding-left:2.1em}
-  .horizon{min-height:88vw}
+  .worlds{grid-template-columns:1fr;gap:64px;padding:50px 0 20px}
+  .world .cap{padding:0 var(--pad)}
+  .world:last-child video{width:86%;margin:0 auto}
+  .world h2{font-size:min(9.4vw,56px)}
+  .horizon{min-height:max(100svh,150vw)}
+  .write{margin-top:clamp(56px,11svh,120px)}
   .planet{width:170vw;transform:translate(-50%,60%)}
   .support{width:100%;justify-content:center}
-  .artist .note{text-align:center;max-width:none}
   footer{flex-direction:column-reverse;align-items:center;gap:2px;padding-top:0;padding-bottom:calc(env(safe-area-inset-bottom) + 14px)}
-  dialog{padding:18px 20px 22px}
 }
-@media (max-aspect-ratio:1/1) and (min-width:700px){.support{width:auto}.artist .note{text-align:left}}
+@media (max-aspect-ratio:1/1) and (min-width:700px){.support{width:auto}}
 /* phone on its side */
 @media (max-height:500px) and (min-aspect-ratio:1/1){.watch{left:auto;right:var(--pad);transform:none}.ring{width:44px;height:44px}.watch{gap:12px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
@@ -182,38 +175,59 @@ dialog .sub{color:var(--mist);margin:2px 0 16px}
 
 <header class="top">
   <div><span lang="ru">Руслан Трубчик</span><span lang="en">Ruslan Trubchik</span><small><span lang="ru">медиахудожник</span><span lang="en">media artist</span></small></div>
-  <div class="tools"><button class="quiet" data-support aria-haspopup="dialog"><span lang="ru">Подарить</span><span lang="en">Give</span></button>
+  <div class="tools"><a class="quiet" href="https://t.me/trubchik" target="_blank" rel="noopener">Telegram</a>
   <nav class="langs" aria-label="Language / Язык"><button data-lang="ru">RU</button><button data-lang="en">EN</button></nav></div>
 </header>
 
 <main>
 <section class="hero">
-  <a class="stage" id="stage" data-film href="https://youtu.be/9Xvw1q_vdyE" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+  <a class="stage" id="stage" data-film="9Xvw1q_vdyE" href="https://youtu.be/9Xvw1q_vdyE" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
     <video id="intro" muted playsinline preload="none" poster="media/flower-bud.webp"></video>
     <video id="loop" muted playsinline loop preload="none"></video>
     <img class="fallback" src="media/flower-open.webp" alt="" loading="lazy">
   </a>
   <h1 aria-label="CODE ALIVE"><span>CODE</span><span>ALIVE</span></h1>
-  <a class="watch" data-film href="https://youtu.be/9Xvw1q_vdyE" target="_blank" rel="noopener">
+  <a class="watch" data-film="9Xvw1q_vdyE" href="https://youtu.be/9Xvw1q_vdyE" target="_blank" rel="noopener">
     <span class="ring"><svg viewBox="0 0 15 17" aria-hidden="true"><path d="M0 0l15 8.5L0 17z"/></svg></span>
     <i><span lang="ru">Смотреть фильм</span><span lang="en">Watch the film</span></i><time datetime="PT5M50S">5:50</time>
   </a>
 </section>
 
-<section class="artist" id="thanks">
+<section class="artist">
   <div class="text reveal">
     <h2 class="steps">
-      <span lang="ru"><span>Я делаю</span><span>первые шаги</span><span>туда, где музыку</span><span>можно увидеть.</span></span>
-      <span lang="en"><span>I’m taking</span><span>my first steps</span><span>toward music</span><span>you can see.</span></span>
+      <span lang="ru"><span>Я медиахудожник.</span><span>Соединяю музыку,</span><span>свет и 3D-миры.</span></span>
+      <span lang="en"><span>I’m a media artist.</span><span>I connect music,</span><span>light and 3D worlds.</span></span>
     </h2>
-    <p class="sign"><span lang="ru"><span class="line">Лучший подарок<span data-until="2026-12-31" hidden> на день рождения</span> — вклад в моё творчество.</span> <span class="line">Для меня это знак, что мне туда.</span></span><span lang="en"><span class="line">The best <span data-until="2026-12-31" hidden>birthday </span>gift is a contribution to my art.</span> <span class="line">To me, it’s a sign that this is my path.</span></span></p>
-    <button class="support" data-support aria-haspopup="dialog"><span lang="ru">Сделать подарок</span><span lang="en">Send a gift</span></button>
-    <p class="note"><span lang="ru"><span class="line">Разово, сумма любая.</span> <span class="line">Это поможет создавать новые миры.</span></span><span lang="en"><span class="line">One-time, any amount.</span> <span class="line">It helps me create new worlds.</span></span></p>
+    <p class="sign"><span lang="ru">Я играю, и цветок отвечает: высокие ноты зажигают свет, фортепиано оживляет лепестки, удар барабана будит сердце.</span><span lang="en">I play, and the flower answers: high notes bring light, the piano brings the petals to life, the kick wakes its heart.</span></p>
+    <p><span lang="ru"><span class="line">И музыку, и визуал создаю сам.</span> <span class="line">Из этого получаются фильмы и живые эфиры.</span></span><span lang="en"><span class="line">I create both the music and the visuals.</span> <span class="line">They become films and live streams.</span></span></p>
   </div>
-  <video id="breath" class="reveal" muted playsinline loop preload="none" poster="media/breath.webp" aria-label="Ruslan Trubchik"></video>
+  <video id="breath" class="reveal" data-loop="media/breath.mp4" muted playsinline loop preload="none" poster="media/breath.webp" aria-label="Ruslan Trubchik"></video>
 </section>
 
-<section class="horizon">
+<section class="worlds">
+  <a class="world reveal" data-film="eZFpe8QBIEw" href="https://youtu.be/eZFpe8QBIEw" target="_blank" rel="noopener">
+    <video data-loop="media/lotus.mp4" style="--shape:1280/772" muted playsinline loop preload="none" poster="media/lotus.webp" aria-hidden="true"></video>
+    <div class="cap"><h2><span lang="ru">Лотос</span><span lang="en">Lotus</span></h2>
+    <p><span lang="ru">Раскрывается от моей импровизации на фортепиано.</span><span lang="en">It blooms as I improvise on the piano.</span></p>
+    <span class="go"><span><span lang="ru">Смотреть фильм</span><span lang="en">Watch the film</span> · 2:59</span><svg viewBox="0 0 22 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5"/></svg></span></div>
+  </a>
+  <a class="world reveal" href="https://www.tiktok.com/@intentionalist" target="_blank" rel="noopener">
+    <video data-loop="media/orbis.mp4" style="--shape:800/880" muted playsinline loop preload="none" poster="media/orbis.webp" aria-hidden="true"></video>
+    <div class="cap"><h2><span lang="ru">Глубина</span><span lang="en">Depth</span></h2>
+    <p><span lang="ru">Живой эфир: зрители выбирают существо, я бужу его музыкой.</span><span lang="en">A live stream: viewers pick a creature, I wake it with music.</span></p>
+    <span class="go"><span><span lang="ru">Эфиры в TikTok</span><span lang="en">Streams on TikTok</span></span><svg viewBox="0 0 22 12" aria-hidden="true"><path d="M0 6h21M16 1l5 5-5 5"/></svg></span></div>
+  </a>
+</section>
+
+<section class="horizon" id="write">
+  <div class="write reveal">
+    <h2 class="steps">
+      <span lang="ru"><span>Есть идея</span><span>или вопрос?</span><span>Напишите мне.</span></span>
+      <span lang="en"><span>Have an idea</span><span>or a question?</span><span>Write to me.</span></span>
+    </h2>
+    <a class="support" href="https://t.me/trubchik" target="_blank" rel="noopener"><span lang="ru">Написать в Telegram</span><span lang="en">Message me on Telegram</span></a>
+  </div>
   <div class="planet" aria-hidden="true"><img src="media/mandala.webp" alt="" loading="lazy" width="1800" height="1800"></div>
   <footer>
     <span>© 2026 <span lang="ru">Руслан Трубчик</span><span lang="en">Ruslan Trubchik</span></span>
@@ -222,51 +236,12 @@ dialog .sub{color:var(--mist);margin:2px 0 16px}
 </section>
 </main>
 
-<dialog id="ways" aria-labelledby="waysTitle">
-  <div class="bar"><h2 id="waysTitle"><span lang="ru">Сделать подарок</span><span lang="en">Send a gift</span></h2><button class="x" aria-label="Закрыть / Close"><svg viewBox="0 0 18 18"><path d="M1 1l16 16M17 1L1 17"/></svg></button></div>
-  <p class="sub"><span lang="ru">Сумму выбираете вы.</span><span lang="en">You choose the amount.</span></p>
-  <a class="way" data-pay="stripe" target="_blank" rel="noopener"><span><span lang="ru">Банковская карта</span><span lang="en">Bank card</span><small><span lang="ru">любая страна, кроме России и Беларуси</span><span lang="en">any country except Russia and Belarus</span></small></span><svg viewBox="0 0 22 12"><path d="M0 6h21M16 1l5 5-5 5"/></svg></a>
-  <a class="way" data-pay="tribute" target="_blank" rel="noopener"><span><span lang="ru">Карта России или СБП</span><span lang="en">Russian card or SBP</span><small><span lang="ru">списание в рублях</span><span lang="en">charged in rubles</span></small></span><svg viewBox="0 0 22 12"><path d="M0 6h21M16 1l5 5-5 5"/></svg></a>
-  <a class="way" data-pay="tribute" target="_blank" rel="noopener"><span><span lang="ru">Карта Беларуси</span><span lang="en">Belarusian card</span><small><span lang="ru">Visa или Mastercard с онлайн-платежами за рубеж</span><span lang="en">Visa or Mastercard with payments abroad enabled</span></small></span><svg viewBox="0 0 22 12"><path d="M0 6h21M16 1l5 5-5 5"/></svg></a>
-  <button class="way" id="crypto" aria-haspopup="dialog"><span><span lang="ru">Криптовалюта</span><span lang="en">Crypto</span><small>USDT, USDC, BTC, ETH</small></span><svg viewBox="0 0 22 12"><path d="M0 6h21M16 1l5 5-5 5"/></svg></button>
-</dialog>
-
-<dialog id="wallet" aria-labelledby="coinsTitle">
-  <div class="bar"><button class="back" id="back"><span lang="ru">← Другие способы</span><span lang="en">← Other ways</span></button><button class="x" aria-label="Закрыть / Close"><svg viewBox="0 0 18 18"><path d="M1 1l16 16M17 1L1 17"/></svg></button></div>
-  <h2 id="coinsTitle" hidden>Crypto</h2>
-  <fieldset class="coins" aria-label="Монета и сеть / Asset and network">
-    <label><input type="radio" name="coin" value="usdt-tron" checked><span>USDT<small>TRON</small></span></label>
-    <label><input type="radio" name="coin" value="usdt-eth"><span>USDT<small>Ethereum</small></span></label>
-    <label><input type="radio" name="coin" value="usdc-eth"><span>USDC<small>Ethereum</small></span></label>
-    <label><input type="radio" name="coin" value="btc"><span>BTC<small>Bitcoin</small></span></label>
-    <label><input type="radio" name="coin" value="eth"><span>ETH<small>Ethereum</small></span></label>
-  </fieldset>
-  <div aria-live="polite">
-    <img id="qr" alt="" width="420" height="420">
-    <code id="address" dir="ltr"></code>
-    <p class="only"><span lang="ru">Отправляйте только</span><span lang="en">Send only</span> <b id="asset"></b> <span lang="ru">в сети</span><span lang="en">on</span> <b id="network"></b></p>
-  </div>
-  <button class="copy" id="copy" aria-live="polite"></button>
-</dialog>
-
-<dialog id="film" aria-label="CODE ALIVE">
-  <div class="bar"><a href="https://youtu.be/9Xvw1q_vdyE" target="_blank" rel="noopener"><span lang="ru">Открыть на YouTube</span><span lang="en">Open on YouTube</span></a><button class="quiet" data-support><span lang="ru">Подарить</span><span lang="en">Give</span></button><button class="x" aria-label="Закрыть / Close"><svg viewBox="0 0 18 18"><path d="M1 1l16 16M17 1L1 17"/></svg></button></div>
+<dialog id="film" aria-label="Фильм / Film">
+  <div class="bar"><a id="onYoutube" target="_blank" rel="noopener"><span lang="ru">Открыть на YouTube</span><span lang="en">Open on YouTube</span></a><button class="x" aria-label="Закрыть / Close"><svg viewBox="0 0 18 18"><path d="M1 1l16 16M17 1L1 17"/></svg></button></div>
   <div class="frame"></div>
 </dialog>
 
 <script>
-/* Change here only: the film and the payment links. */
-const FILM = '9Xvw1q_vdyE';
-const PAY = {stripe: 'https://buy.stripe.com/6oU8wQe2odPhc5e5an04802', tribute: 'https://web.tribute.tg/d/WQ6'};
-const ETH = '0x2Da428F62C2A0354B45F87a3dc57420216C484E8';
-const WALLETS = {
-  'usdt-tron': ['USDT', 'TRON (TRC-20)', 'TR7bfjjEmGgwbWx25PxnySDFCgfX6h7m5n'],
-  'usdt-eth': ['USDT', 'Ethereum (ERC-20)', ETH],
-  'usdc-eth': ['USDC', 'Ethereum (ERC-20)', ETH],
-  btc: ['BTC', 'Bitcoin', 'bc1q3gvhcprp27jrseqha65rg89mr2x378ga5rx68h'],
-  eth: ['ETH', 'Ethereum', ETH]
-};
-
 const $ = id => document.getElementById(id), all = s => document.querySelectorAll(s);
 const root = document.documentElement, here = new URL(location.href), local = location.protocol === 'file:';
 root.classList.add('js');
@@ -283,10 +258,9 @@ all('[data-lang]').forEach(b => b.onclick = () => {
   here.searchParams.set('lang', b.dataset.lang);
   if (!local) history.replaceState(null, '', here);
 });
-const say = (ru, en) => root.lang === 'ru' ? ru : en;
 
 /* the flower: the bud opens once, then turns without a seam */
-const stage = $('stage'), intro = $('intro'), loop = $('loop'), breath = $('breath');
+const stage = $('stage'), intro = $('intro'), loop = $('loop');
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const small = innerWidth * Math.min(devicePixelRatio, 2) < 1100 ? '-m' : '';
 let live = intro, heroSeen = true, filmOn = false;
@@ -305,9 +279,13 @@ else {
   };
   new IntersectionObserver(([e]) => { heroSeen = e.isIntersecting; tend(); }).observe(stage);
   document.addEventListener('visibilitychange', tend);
-  new IntersectionObserver(([e]) => {
-    if (e.isIntersecting) { if (!breath.src) breath.src = 'media/breath.mp4'; run(breath); } else breath.pause();
-  }, {rootMargin: '200px'}).observe(breath);
+  /* the other clips load and play only near the screen */
+  const near = new IntersectionObserver(es => es.forEach(({target: v, isIntersecting}) => {
+    if (!isIntersecting) return v.pause();
+    if (!v.src) v.src = v.dataset.loop;
+    run(v);
+  }), {rootMargin: '200px'});
+  all('[data-loop]').forEach(v => near.observe(v));
 }
 const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); seen.unobserve(e.target); } }), {threshold: .18});
 all('.reveal').forEach(n => seen.observe(n));
@@ -318,47 +296,16 @@ all('[data-film]').forEach(a => a.onclick = e => {
   if (local || e.metaKey || e.ctrlKey || e.shiftKey) return;
   e.preventDefault();
   const f = document.createElement('iframe');
-  f.title = 'CODE ALIVE'; f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media'; 
-  f.src = `https://www.youtube-nocookie.com/embed/${FILM}?autoplay=1&playsinline=1&rel=0&hl=${root.lang}`;
+  f.title = a.dataset.film === '9Xvw1q_vdyE' ? 'CODE ALIVE' : 'Lotus'; f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media'; 
+  f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.film}?autoplay=1&playsinline=1&rel=0&hl=${root.lang}`;
+  $('onYoutube').href = a.href;
   film.querySelector('.frame').replaceChildren(f);
   film.showModal(); filmOn = true; tend();
 });
 film.onclose = () => { film.querySelector('.frame').replaceChildren(); filmOn = false; tend(); };
 
-/* support */
-const ways = $('ways'), wallet = $('wallet');
-all('[data-pay]').forEach(a => a.href = PAY[a.dataset.pay]);
-all('[data-support]').forEach(b => b.onclick = () => { film.close(); ways.showModal(); });
-/* the birthday line shows itself only until its date, then the everyday line takes its place */
-all('[data-until]').forEach(n => n.hidden = new Date() > new Date(n.dataset.until + 'T23:59:59'));
-all('[data-after]').forEach(n => n.hidden = new Date() <= new Date(n.dataset.after + 'T23:59:59'));
-$('crypto').onclick = () => { ways.close(); showWallet(); wallet.showModal(); };
-$('back').onclick = () => { wallet.close(); ways.showModal(); };
-all('dialog').forEach(d => {
-  d.querySelector('.x').onclick = () => d.close();
-  d.addEventListener('click', e => { if (e.target === d) { const r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); } });
-});
-const coin = () => document.querySelector('input[name=coin]:checked').value;
-const idle = () => $('copy').textContent = say('Скопировать адрес', 'Copy address');
-let timer;
-function showWallet() {
-  const key = coin(), [asset, network, address] = WALLETS[key];
-  $('asset').textContent = asset; $('network').textContent = network; $('address').textContent = address;
-  $('qr').src = `qr/${key}.webp`; $('qr').alt = `QR: ${asset}, ${network}`;
-  clearTimeout(timer); idle();
-}
-all('input[name=coin]').forEach(r => r.onchange = showWallet);
-$('copy').onclick = async () => {
-  const key = coin();
-  let done = true;
-  try { await navigator.clipboard.writeText(WALLETS[key][2]); } catch { done = false; }
-  if (coin() !== key) return;
-  if (!done) { const r = document.createRange(), s = getSelection(); r.selectNodeContents($('address')); s.removeAllRanges(); s.addRange(r); }
-  $('copy').textContent = done ? say('Адрес скопирован', 'Address copied') : say('Адрес выделен, скопируйте его', 'Address selected, copy it');
-  clearTimeout(timer); timer = setTimeout(idle, 3000);
-};
-/* trubchik.com/?support=1 opens the payment options at once */
-if (here.searchParams.get('support') === '1') ways.showModal();
+film.querySelector('.x').onclick = () => film.close();
+film.onclick = e => { if (e.target === film) film.close(); };
 </script>
 </body>
 </html>
